@@ -33,3 +33,10 @@ Requested: a place the website can link the Android package from, updated by eve
 ## Out of scope
 
 - Hosting on a custom domain.
+
+## Proceed record
+
+```
+ D plans/pending-releases-repo.md
+?? plans/inprogress-releases-repo.md
+```
